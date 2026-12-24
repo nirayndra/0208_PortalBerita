@@ -12,3 +12,4 @@ Pada final project ini saya mengambil tema **Pelayanan Publik** untuk project **
 ![alt text](UseCase.png)
 
 **ERD**
+![alt text](ERD-Chen.png)
